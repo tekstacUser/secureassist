@@ -501,3 +501,5 @@ secureassist/
 ```
 
 **Safety rules followed by every script:** no `sudo`; nothing written outside this directory; only resources in namespace `secureassist` are created or changed; no real secrets in any committed file.
+
+

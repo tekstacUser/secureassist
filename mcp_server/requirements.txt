@@ -1,3 +1,0 @@
-# SecureAssist MCP server - pinned versions (official MCP Python SDK)
-mcp==1.30.0
-uvicorn==0.34.3
